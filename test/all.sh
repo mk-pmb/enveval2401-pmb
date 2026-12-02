@@ -6,7 +6,7 @@ function run_all_tests () {
   export LANG{,UAGE}=en_US.UTF-8  # make error messages search engine-friendly
   local SELFPATH="$(readlink -m -- "$BASH_SOURCE"/..)"
   cd -- "$SELFPATH" || return $?
-  ./usage_demo.sh || return $?
+  ./verify_demo.sh ./usage_demo.sh || return $?
 }
 
 
