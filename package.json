@@ -1,5 +1,5 @@
 { "name": "enveval2401-pmb",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "This adapter simplifies interaction between node.js and bash.",
   "keywords": [],
 
@@ -16,6 +16,10 @@
 
   "private": false, "license": "ISC",
 
+  "overrides": {
+    "glob": "^15.0.3"
+  },
+
   "bin": "index.js",
   "main": "index.js",
   "scripts": { "test": "elp && bash test/all.sh" },
@@ -24,19 +28,19 @@
 
   "dependencies": {
     "ceson": "^0.1.5",
-    "eslint-pretty-pmb": "^1.0.7",
     "lodash.mapvalues": "^4.6.0",
     "objdive": "^0.1.5",
     "p-fatal": "^0.1.7",
     "read-data-file": "^2.1.5",
     "shq": "^1.0.3",
     "txtrafo": "^0.0.3",
-    "usnam-pmb": "^0.2.5"
+    "usnam-pmb": "^0.2.6"
   },
   "devDependencies": {
-    "eslint-config-nodejs-pmb": "^0.3.14",
+    "eslint-config-nodejs-pmb": "^0.3.21",
     "eslint-plugin-json-light-pmb": "^1.0.7",
-    "eslint-plugin-n": "^17.16.2"
+    "eslint-plugin-n": "^18.6.0",
+    "eslint-pretty-pmb": "^1.0.8"
   },
 
 
