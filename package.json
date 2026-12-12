@@ -16,16 +16,15 @@
 
   "private": false, "license": "ISC",
 
-  "overrides": {
-    "glob": "^15.0.3"
-  },
-
   "bin": "index.js",
   "main": "index.js",
   "scripts": { "test": "elp && bash test/all.sh" },
   "directories": { "test": "test" },
   "eslintConfig": { "extends": "nodejs-pmb" },
 
+  "overrides": {
+    "glob": "^15.0.3"
+  },
   "dependencies": {
     "ceson": "^0.1.5",
     "lodash.mapvalues": "^4.6.0",
